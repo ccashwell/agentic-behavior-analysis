@@ -1,0 +1,29 @@
+# Hook Development Rules
+
+## Hook Architecture
+- Hooks are TypeScript files in `hooks/src/` that compile to `.mjs` bundles in `hooks/dist/`.
+- Use esbuild for compilation. The build script is in `hooks/package.json`.
+- Shared utilities go in `hooks/src/shared/`.
+
+## Hook Guidelines
+- Each hook should have a single, focused purpose.
+- Hooks should be idempotent — running the same hook twice should not cause different results.
+- Handle errors gracefully. A hook failure should not block the user's workflow.
+- Log meaningful messages for debugging.
+
+## ABA-Relevant Hooks
+Potential hooks for this framework:
+- **session-data-validator** — Validate session note completeness before saving.
+- **goal-format-checker** — Ensure treatment goals follow condition-behavior-criteria format.
+- **ethics-flag** — Flag potential ethical concerns in documentation.
+- **ioa-reminder** — Remind when IOA data collection is due.
+- **authorization-tracker** — Track upcoming authorization expiration dates.
+
+## Build and Test
+```bash
+cd hooks && npm run build   # Compile TypeScript to dist/
+cd hooks && npm run check   # Type-check without emitting
+cd hooks && npm test        # Run vitest tests
+```
+
+Consider these rules if they affect your changes.

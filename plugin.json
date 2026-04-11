@@ -1,0 +1,20 @@
+{
+  "name": "agentic-behavior-analysis",
+  "description": "Applied behavior analysis practitioner squad — assessment, treatment planning, data analysis, supervision, ethics, and clinical writing agents for BCBAs and behavior analytic professionals",
+  "version": "1.0.0",
+  "author": {
+    "name": "ccashwell",
+    "url": "https://github.com/ccashwell"
+  },
+  "repository": "https://github.com/ccashwell/agentic-behavior-analysis",
+  "license": "MIT",
+  "keywords": [
+    "applied-behavior-analysis",
+    "aba",
+    "bcba",
+    "behavior-analyst",
+    "functional-behavior-assessment",
+    "clinical-practice",
+    "claude-code"
+  ]
+}

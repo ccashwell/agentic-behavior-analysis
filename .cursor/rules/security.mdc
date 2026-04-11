@@ -1,0 +1,23 @@
+# Security and Privacy Rules
+
+## Client Data Protection
+- Never include real client names, dates of birth, or other PHI in agent output, skills, rules, or documentation templates.
+- All examples in agents and skills must use pseudonyms or clearly fictional composites.
+- Templates should include placeholder fields (e.g., "[Client Name]", "[DOB]") rather than sample PHI.
+
+## HIPAA Compliance
+- Hooks that process client data must not log PHI to console or files.
+- Data storage recommendations must specify HIPAA-compliant systems.
+- Telehealth recommendations must reference HIPAA-compliant platforms.
+
+## Credential Security
+- Never store BACB credentials, insurance logins, or API keys in repository files.
+- Use environment variables or secure credential stores for any integrations.
+- The `.gitignore` must exclude `.env` files, credential files, and client data directories.
+
+## Record Handling
+- Templates should remind users of record retention requirements (7+ years).
+- Disposal guidance should reference secure destruction methods.
+- Access control recommendations should follow the minimum necessary principle.
+
+Consider these rules if they affect your changes.

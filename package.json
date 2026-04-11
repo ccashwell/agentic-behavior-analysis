@@ -1,0 +1,48 @@
+{
+  "name": "agentic-behavior-analysis",
+  "version": "1.0.0",
+  "description": "Applied behavior analysis practitioner squad — agents, skills, and clinical workflows for BCBAs, RBTs, and behavior analytic professionals",
+  "type": "module",
+  "bin": {
+    "agentic-behavior-analysis": "./bin/cli.mjs"
+  },
+  "files": [
+    "agents/",
+    "skills/",
+    "hooks/dist/",
+    "hooks/hooks.json",
+    "rules/",
+    "plugin.json",
+    "bin/",
+    "install.sh",
+    "CLAUDE.md",
+    "AGENTS.md"
+  ],
+  "keywords": [
+    "applied-behavior-analysis",
+    "aba",
+    "bcba",
+    "rbt",
+    "behavior-analyst",
+    "functional-behavior-assessment",
+    "behavior-intervention-plan",
+    "verbal-behavior",
+    "single-subject-design",
+    "claude-code",
+    "ai-agents",
+    "clinical-practice"
+  ],
+  "author": "ccashwell (https://github.com/ccashwell)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ccashwell/agentic-behavior-analysis.git"
+  },
+  "homepage": "https://github.com/ccashwell/agentic-behavior-analysis#readme",
+  "bugs": {
+    "url": "https://github.com/ccashwell/agentic-behavior-analysis/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

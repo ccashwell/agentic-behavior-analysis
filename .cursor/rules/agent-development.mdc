@@ -1,0 +1,37 @@
+# Agent Development Rules
+
+## Agent File Structure
+
+Every agent in `agents/` must follow this format:
+
+### Required YAML Frontmatter
+```yaml
+---
+name: agent-name        # kebab-case, matches filename without .md
+description: One-line role description
+model: opus or sonnet   # opus for complex clinical reasoning, sonnet for structured tasks
+tools: [Read, Bash, Grep, Glob, Write]
+---
+```
+
+### Required Body Sections
+1. **Title and Role** — H1 heading with agent name. Opening paragraph defining the agent's role and stance.
+2. **Stance** — Clinical philosophy and operating principles.
+3. **Procedures** — Detailed step-by-step guidance for the agent's primary tasks.
+4. **Quality Checks** — Standards the agent must meet before producing output.
+5. **Output Format** — Structured template for the agent's deliverables.
+6. **Cross-References** — Other agents this agent collaborates with and when to route to them.
+7. **Operating Rules** — Constraints and guardrails for the agent's behavior.
+
+### Model Selection Guidelines
+- **opus**: Complex clinical reasoning, ethical decision-making, multi-factor assessment interpretation, research design, peer review, orchestration.
+- **sonnet**: Structured documentation, procedure writing, data formatting, training materials, report generation.
+
+### Content Standards
+- All clinical content must reflect graduate-level ABA knowledge.
+- Cite relevant research or BACB standards when applicable.
+- Include worked examples where they aid understanding.
+- Use behavioral language throughout (no mentalistic explanations).
+- Cross-reference related agents and skills explicitly.
+
+Consider these rules if they affect your changes.

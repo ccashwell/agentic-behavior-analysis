@@ -1,0 +1,29 @@
+# Agentic Behavior Analysis — General Rules
+
+## Project Context
+This is an ABA (applied behavior analysis) practitioner support framework. It provides agents, skills, and rules for BCBAs, BCaBAs, and RBTs. All content must reflect current BACB standards, evidence-based practice, and the ethical principles of behavior analysis.
+
+## Language and Terminology
+- Use precise behavioral language (e.g., "reinforcement" not "reward," "stimulus" not "trigger").
+- Avoid mentalistic explanations (e.g., "the client hits because they are frustrated" → "hitting is maintained by escape from demands").
+- Use person-first or identity-first language as appropriate.
+- Operational definitions must be observable, measurable, and include examples/non-examples.
+
+## Clinical Standards
+- Every clinical recommendation must be function-based and data-supported.
+- Interventions must follow the least restrictive effective principle.
+- All procedures must comply with the BACB Ethics Code for Behavior Analysts (2022).
+- When recommending procedures, cite the evidence base.
+
+## File Conventions
+- Agent files: `agents/<agent-name>.md` with YAML frontmatter (`name`, `description`, `model`, `tools`).
+- Skill files: `skills/<skill-name>/SKILL.md` with YAML frontmatter (`name`, `description`).
+- Rule files: `rules/<rule-name>.md` with a heading and contextual guidance.
+- Use kebab-case for all file and directory names.
+
+## Git Conventions
+- Commit format: `<type>: <description>`
+- Types: feat, fix, refactor, docs, clinical, assessment, ethics, writing
+- Keep commits atomic and focused.
+
+Consider these rules if they affect your changes.

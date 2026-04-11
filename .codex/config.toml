@@ -1,0 +1,13 @@
+# Agentic Behavior Analysis - Codex CLI configuration
+# https://github.com/ccashwell/agentic-behavior-analysis
+
+model = "gpt-5.3-codex"
+
+# Codex will read AGENTS.md as project instructions
+project_doc_fallback_filenames = ["AGENTS.md", "CLAUDE.md"]
+
+[history]
+persistence = "local"
+
+[skills]
+path = "skills"

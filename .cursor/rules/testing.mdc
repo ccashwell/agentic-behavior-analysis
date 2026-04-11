@@ -1,0 +1,20 @@
+# Testing Rules
+
+## Hook Testing
+- All hooks in `hooks/src/` must have corresponding tests in `hooks/src/__tests__/`.
+- Use vitest as the test runner.
+- Test both success and failure paths.
+- Mock external dependencies (file system, network).
+
+## Validation
+- Agent files must have valid YAML frontmatter with required fields: `name`, `description`, `model`, `tools`.
+- Skill files must have valid YAML frontmatter with required fields: `name`, `description`.
+- The `name` field must match the filename (agents) or directory name (skills) in kebab-case.
+- The `model` field must be either `opus` or `sonnet`.
+
+## CI Pipeline
+- The `validate.yml` workflow checks frontmatter validity for all agents and skills.
+- It counts agents, skills, hooks, and rules and reports totals.
+- All PRs must pass validation before merge.
+
+Consider these rules if they affect your changes.

@@ -1,0 +1,31 @@
+# Skill Development Rules
+
+## Skill File Structure
+
+Every skill in `skills/<skill-name>/SKILL.md` must follow this format:
+
+### Required YAML Frontmatter
+```yaml
+---
+name: skill-name         # kebab-case, matches directory name
+description: "When to use this skill — one to two sentences describing the trigger."
+---
+```
+
+### Required Body Sections
+1. **Title** — H1 heading with skill name and brief context.
+2. **Purpose** — What this skill provides and when to load it.
+3. **Core Content** — The methodology, procedures, principles, or knowledge module. This is the bulk of the skill.
+4. **Practical Application** — Worked examples, templates, or checklists.
+5. **Quality Checks** — Standards for applying this skill correctly.
+6. **Key References** — Primary literature citations.
+7. **Companion Skills** — Related skills to load alongside.
+
+### Content Standards
+- Skills are deep knowledge modules, not shallow summaries. They should contain enough detail that a BCBA could implement the procedure from the skill alone.
+- Include procedural steps, decision criteria, and common pitfalls.
+- Reference primary literature (not textbooks alone) where possible.
+- Use behavioral language. Avoid mentalistic explanations.
+- Keep formatting clean: use tables for comparisons, numbered lists for procedures, bullet lists for principles.
+
+Consider these rules if they affect your changes.
